@@ -98,13 +98,17 @@ export function LoginForm({ options }: { options: LoginOptions }) {
   return (
     <main className="auth-screen">
       <section className="auth-intro" aria-label="Estude Erem">
-        <Link className="auth-brand" href="/">e<span>estude <strong>erem</strong></span></Link>
-        <h1 className="heading-1">Aprenda no seu ritmo.</h1>
-        <p className="text-secondary">Suas matérias, livros, questões e cadernos num só lugar.</p>
-        <div className="auth-intro-note flex items-center gap-2 text-muted">
-          <BookOpen size={20} aria-hidden="true" />
-          <span>Continue seus estudos em qualquer aparelho com a sua conta.</span>
+        <Link className="auth-brand" href="/"><span className="auth-brand-mark"><BookOpen size={19} /></span><span>estude <strong>erem</strong></span></Link>
+        <div className="auth-editorial">
+          <span className="auth-kicker">UM LUGAR PARA IR MAIS LONGE</span>
+          <h1 className="heading-1">Abra um livro.<br /><em>Descubra o seu próximo capítulo.</em></h1>
+          <p>Seu espaço para aprender, praticar e construir conhecimento — no seu tempo.</p>
         </div>
+        <div className="auth-intro-note">
+          <span className="auth-note-line" />
+          <span>Conhecimento que acompanha você.</span>
+        </div>
+        <span className="auth-edition">ESTUDE EREM <i>·</i> APRENDER É CONSTRUIR</span>
       </section>
 
       <section className="auth-card surface" aria-labelledby="auth-heading">
